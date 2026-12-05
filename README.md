@@ -19,7 +19,7 @@
 I'm always up for talking about games, sharing ideas, meeting other developers, or working on something interesting together.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/TU_LINKEDIN/">
+    <a href="https://www.linkedin.com/in/jos%C3%A9-cruz-a8b47b3a7/">
     <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://store.steampowered.com/curator/46615223">
