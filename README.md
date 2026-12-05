@@ -1,6 +1,6 @@
 # Hey there! 👋 I'm José Cruz
 
-### Game Developer Guadalajara, Mexico 🇲🇽
+### Indie Game Developer From Guadalajara, Mexico 🇲🇽
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Unity+%26+C%23+Developer;Game+jams+NO+enjoyer" alt="Typing SVG" />
