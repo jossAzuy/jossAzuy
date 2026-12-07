@@ -9,23 +9,29 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=jossAzuy&label=Profile%20Views&color=8A2BE2&style=flat" alt="Profile views" />
   <img src="https://img.shields.io/badge/Unity-Developer-black?style=flat&logo=unity&logoColor=white" alt="Unity" />
-  <img src="https://img.shields.io/badge/Location-Guadalajara, México-555?style=flat" alt="Location" />
+  <img src="https://img.shields.io/badge/Location-Guadalajara%2C%20M%C3%A9xico-black?style=flat" alt="Location" />
+  <a href="https://jossazuy.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-jossazuy.github.io-FF5C7A?style=flat" alt="Portfolio" />
+  </a>
 </p>
 
 ---
 
 ## Let's connect!
 
-I'm always up for talking about games, sharing ideas, meeting other developers, or working on something interesting together.
+Whether it's swapping ideas, talking about games, or building something cool together, my inbox is always open.
 
 <p align="center">
-    <a href="https://www.linkedin.com/in/jos%C3%A9-cruz-a8b47b3a7/">
+  <a href="https://jossazuy.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-See%20My%20Work-FF5C7A?style=for-the-badge" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/jos%C3%A9-cruz-a8b47b3a7/">
     <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://store.steampowered.com/curator/46615223">
     <img src="https://img.shields.io/badge/Steam-My%20Games-171A21?style=for-the-badge&logo=steam&logoColor=white" alt="Steam Curator" />
   </a>
-  <a href="https://aliencrimelord.itch.io//">
+  <a href="https://aliencrimelord.itch.io/">
     <img src="https://img.shields.io/badge/itch.io-My%20Games-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="itch.io" />
   </a>
   <a href="mailto:zhonyasgamedev@gmail.com">
@@ -34,15 +40,14 @@ I'm always up for talking about games, sharing ideas, meeting other developers, 
   <a href="https://discord.com/users/TU_ID_DISCORD">
     <img src="https://img.shields.io/badge/Discord-Join%20Me-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
-
 </p>
 
 ---
 
-## A little about me:)
+## A little about me :)
 
 Hey! I'm José.
-I am currently a student in the video game programming engineering program at UNIAT.
+I'm currently studying Video Game Programming Engineering at UNIAT.
 
 A few things about me:
 
@@ -50,8 +55,8 @@ A few things about me:
 - I'm currently learning more about 3D modeling (PSX style)
 - Always happy to collaborate on ...
 - Ask me about music, architecture, and movies (Note: I'm no expert.)
-- One of my biggest dreams is create a AAA-quality horror game set in space (Like Dead Space or Alien Isolation)
-  
+- One of my biggest dreams is to create a AAA-quality horror game set in space (like Dead Space or Alien: Isolation)
+
 ---
 
 ## Inventory (Tech Stack)
